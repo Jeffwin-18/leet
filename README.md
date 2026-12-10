@@ -549,6 +549,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Jeffwin-18/leet/tree/master/0100-same-tree) |
+| [0404-sum-of-left-leaves](https://github.com/Jeffwin-18/leet/tree/master/0404-sum-of-left-leaves) |
 | [0427-construct-quad-tree](https://github.com/Jeffwin-18/leet/tree/master/0427-construct-quad-tree) |
 ## Bracket Sequences
 |  |
@@ -586,6 +587,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0100-same-tree](https://github.com/Jeffwin-18/leet/tree/master/0100-same-tree) |
 | [0279-perfect-squares](https://github.com/Jeffwin-18/leet/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Jeffwin-18/leet/tree/master/0322-coin-change) |
+| [0404-sum-of-left-leaves](https://github.com/Jeffwin-18/leet/tree/master/0404-sum-of-left-leaves) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -610,8 +612,10 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Jeffwin-18/leet/tree/master/0100-same-tree) |
+| [0404-sum-of-left-leaves](https://github.com/Jeffwin-18/leet/tree/master/0404-sum-of-left-leaves) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Jeffwin-18/leet/tree/master/0100-same-tree) |
+| [0404-sum-of-left-leaves](https://github.com/Jeffwin-18/leet/tree/master/0404-sum-of-left-leaves) |
 <!---LeetCode Topics End-->
