@@ -551,6 +551,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0100-same-tree](https://github.com/Jeffwin-18/leet/tree/master/0100-same-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Jeffwin-18/leet/tree/master/0404-sum-of-left-leaves) |
 | [0427-construct-quad-tree](https://github.com/Jeffwin-18/leet/tree/master/0427-construct-quad-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/Jeffwin-18/leet/tree/master/0543-diameter-of-binary-tree) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -613,9 +614,15 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | ------- |
 | [0100-same-tree](https://github.com/Jeffwin-18/leet/tree/master/0100-same-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Jeffwin-18/leet/tree/master/0404-sum-of-left-leaves) |
+| [0543-diameter-of-binary-tree](https://github.com/Jeffwin-18/leet/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Jeffwin-18/leet/tree/master/0100-same-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Jeffwin-18/leet/tree/master/0404-sum-of-left-leaves) |
+| [0543-diameter-of-binary-tree](https://github.com/Jeffwin-18/leet/tree/master/0543-diameter-of-binary-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Jeffwin-18/leet/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
