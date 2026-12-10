@@ -548,6 +548,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Jeffwin-18/leet/tree/master/0100-same-tree) |
 | [0427-construct-quad-tree](https://github.com/Jeffwin-18/leet/tree/master/0427-construct-quad-tree) |
 ## Bracket Sequences
 |  |
@@ -582,6 +583,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Jeffwin-18/leet/tree/master/0100-same-tree) |
 | [0279-perfect-squares](https://github.com/Jeffwin-18/leet/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Jeffwin-18/leet/tree/master/0322-coin-change) |
 ## Knapsack Problem
@@ -604,4 +606,12 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Jeffwin-18/leet/tree/master/0062-unique-paths) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/Jeffwin-18/leet/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/Jeffwin-18/leet/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
