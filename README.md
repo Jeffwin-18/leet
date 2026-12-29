@@ -62,6 +62,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | ------- |
 | [0013-roman-to-integer](https://github.com/Jeffwin-18/leet/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Jeffwin-18/leet/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0020-valid-parentheses](https://github.com/Jeffwin-18/leet/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Jeffwin-18/leet/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/Jeffwin-18/leet/tree/master/0058-length-of-last-word) |
 | [0115-distinct-subsequences](https://github.com/Jeffwin-18/leet/tree/master/0115-distinct-subsequences) |
@@ -390,6 +391,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Jeffwin-18/leet/tree/master/0020-valid-parentheses) |
 | [0402-remove-k-digits](https://github.com/Jeffwin-18/leet/tree/master/0402-remove-k-digits) |
 | [0856-score-of-parentheses](https://github.com/Jeffwin-18/leet/tree/master/0856-score-of-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Jeffwin-18/leet/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -555,6 +557,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Jeffwin-18/leet/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Jeffwin-18/leet/tree/master/0022-generate-parentheses) |
 | [0856-score-of-parentheses](https://github.com/Jeffwin-18/leet/tree/master/0856-score-of-parentheses) |
 ## Trie
