@@ -78,6 +78,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [1108-defanging-an-ip-address](https://github.com/Jeffwin-18/leet/tree/master/1108-defanging-an-ip-address) |
 | [1859-sorting-the-sentence](https://github.com/Jeffwin-18/leet/tree/master/1859-sorting-the-sentence) |
 | [2418-sort-the-people](https://github.com/Jeffwin-18/leet/tree/master/2418-sort-the-people) |
+| [2833-furthest-point-from-origin](https://github.com/Jeffwin-18/leet/tree/master/2833-furthest-point-from-origin) |
 ## Recursion
 |  |
 | ------- |
@@ -263,6 +264,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [1748-sum-of-unique-elements](https://github.com/Jeffwin-18/leet/tree/master/1748-sum-of-unique-elements) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Jeffwin-18/leet/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Jeffwin-18/leet/tree/master/2206-divide-array-into-equal-pairs) |
+| [2833-furthest-point-from-origin](https://github.com/Jeffwin-18/leet/tree/master/2833-furthest-point-from-origin) |
 ## Bubble Sort
 |  |
 | ------- |
